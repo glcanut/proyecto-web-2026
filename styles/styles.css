@@ -118,6 +118,11 @@ p {
     color: var(--primary-color);
 }
 
+.navbar-nav .nav-link.active {
+    color: var(--primary-color);
+    font-style: italic;
+    font-weight: bold;
+}
 
 /* MAIN */
 
@@ -263,7 +268,6 @@ main {
 
 .marvel {
     background-image: url("../assets/marvelLogo.jpg");
-    height: 389px;
 }
 
 .dc {
@@ -417,40 +421,20 @@ main {
     grid-area: item3;
 }
 
-@media (min-width: 1024px) {
+.latest-products {
+    padding: 4rem 0;
+}
 
-    .navbar,
-    main {
-        max-width: 1400px;
-    }
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+}
 
-    .products-flex {
-        grid-template-columns: repeat(4, 1fr);
-    }
-
-    .footer-content {
-        grid-template-columns: repeat(4, 1fr);
-    }
-
-    h1 {
-        font-size: 4rem;
-    }
-
-    h2 {
-        font-size: 2.5rem;
-    }
-
-    .catalog-grid {
-        grid-template-columns: repeat(3, 1fr);
-        grid-template-rows: repeat(2, 1fr);
-        grid-template-areas:
-            "item1 item2 item2"
-            "item3 item3 item3";
-        /* place-items: center; */
-        gap: 1rem;
-        margin-top: 2.5rem;
-    }
-
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, .6);
+    border-radius: 50%;
+    padding: 1.2rem;
 }
 
 @media (min-width: 768px) {
@@ -459,6 +443,10 @@ main {
         flex-direction: row;
         justify-content: space-between;
         align-items: center;
+    }
+
+    .container-fluid {
+        gap: 3rem;
     }
 
     .nav-links {
@@ -516,4 +504,63 @@ main {
         margin-top: 2.5rem;
     }
 
+    .catalog-item.item1 img {
+        width: 600px;
+    }
+
+    .catalog-item.item2 img {
+        width: 600px;
+    }
+
+    .catalog-item.item3 img {
+        height: 264px;
+    }
+
+}
+
+@media (min-width: 1024px) {
+
+    .navbar,
+    main {
+        max-width: 1400px;
+    }
+
+    .products-flex {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    h1 {
+        font-size: 4rem;
+    }
+
+    h2 {
+        font-size: 2.5rem;
+    }
+
+    .catalog-grid {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        grid-template-areas:
+            "item1 item2 item2"
+            "item3 item3 item3";
+        /* place-items: center; */
+        gap: 1rem;
+        margin-top: 2.5rem;
+    }
+
+    .catalog-item.item1 img {
+        width: 600px;
+    }
+
+    .catalog-item.item2 img {
+        width: 600px;
+    }
+
+    .catalog-item.item3 img {
+        height: 264px;
+    }
 }
