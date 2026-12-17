@@ -722,6 +722,195 @@ main {
         0 0 40px rgba(0, 212, 255, .15);
 }
 
+/* PAGINA CATALOGO */
+
+.product-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: var(--card);
+    border: 1px solid #34476a;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform .2s, box-shadow .2s
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 35px #0005
+}
+
+.product-image {
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+    isolation: isolate;
+    position: relative;
+    background: radial-gradient(circle at 50% 25%, var(--glow), #121c35 68%)
+}
+
+.figure-icon {
+    font-size: clamp(3.1rem, 10vw, 6rem);
+    filter: drop-shadow(0 14px 10px #0008)
+}
+
+.rarity {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    border: 1px solid var(--edge);
+    padding: .3rem .55rem;
+    font-size: .62rem;
+    font-weight: 850;
+    border-radius: 8px;
+    background: #111b31ed;
+    line-height: 1.35
+}
+
+.product-body {
+    padding: .9rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1
+}
+
+.product-name {
+    font-size: 1rem;
+    font-weight: 800;
+    margin: 0 0 .25rem
+}
+
+.product-meta {
+    font-size: .75rem;
+    color: #c3d0e7
+}
+
+.price {
+    font-size: 1.25rem;
+    font-weight: 900;
+    margin: .8rem 0
+}
+
+.seller {
+    font-size: .73rem;
+    border-top: 1px solid #394963;
+    padding-top: .65rem;
+    margin-top: auto;
+    color: #bfd0eb
+}
+
+.action {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background: linear-gradient(120deg, #78b7ff, #90a3ff);
+    color: #081323;
+    border: 0;
+    border-radius: 10px;
+    padding: .7rem .4rem;
+    font-weight: 850;
+    font-size: .9rem
+}
+
+.action:hover {
+    background: #b4d7ff;
+    color: #081323
+}
+
+.action:focus-visible,
+.close-modal:focus-visible {
+    outline: 3px solid var(--cyan);
+    outline-offset: 3px
+}
+
+.css-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1090;
+    background: #030917d9;
+    overflow: auto;
+    padding: 14px
+}
+
+.css-modal:target {
+    display: flex;
+    align-items: safe center;
+    justify-content: center
+}
+
+.modal-panel {
+    background: #17233a;
+    border: 1px solid #506484;
+    border-radius: 18px;
+    max-width: 790px;
+    width: 100%;
+    margin: auto;
+    box-shadow: 0 22px 80px #0009
+}
+
+.modal-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid #394e70
+}
+
+.close-modal {
+    font-size: 1.7rem;
+    color: #eaf1ff;
+    text-decoration: none;
+    line-height: 1
+}
+
+.modal-mid {
+    padding: 1.25rem
+}
+
+.modal-image {
+    background: radial-gradient(circle at top, var(--glow), #14203a 70%);
+    border-radius: 14px;
+    min-height: 220px;
+    display: grid;
+    place-items: center;
+    font-size: 6rem
+}
+
+.detail-lines dt {
+    color: #bbcbe6;
+    font-size: .8rem
+}
+
+.detail-lines dd {
+    font-weight: 650;
+    margin-bottom: .7rem
+}
+
+.modal-bottom {
+    border-top: 1px solid #394e70;
+    padding: 1rem 1.25rem
+}
+
+.not-ready {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background: #566781;
+    color: #fff;
+    padding: .75rem;
+    border-radius: 10px;
+    cursor: not-allowed;
+    border: none;
+    font-weight: 750
+}
+
+.info-note {
+    font-size: .77rem;
+    color: #b2c2df
+}
+
+
 /* ---------------------------------------------------------------------------------------------- */
 /* TABLET */
 /* ---------------------------------------------------------------------------------------------- */
@@ -907,6 +1096,27 @@ main {
     .carousel-character-caption p {
 
         font-size: 20px;
+    }
+
+    /* CATALOGO */
+    .intro {
+        padding: 4rem 0 2.5rem
+    }
+
+    .product-body {
+        padding: 1.05rem
+    }
+
+    .product-name {
+        font-size: 1.1rem
+    }
+
+    .price {
+        font-size: 1.42rem
+    }
+
+    .css-modal {
+        padding: 24px
     }
 
 }

@@ -37,31 +37,472 @@
                         <li class="nav-item">
                             <a class="nav-link" href="./carrito.html">Carrito</a>
                         </li>
-                        <!-- <li class="nav-item">
-                            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-                        </li> -->
                     </ul>
                 </div>
             </div>
         </nav>
     </header>
     <main>
-        <h1>Catálogo de Productos</h1>
-        <p>Explora nuestra amplia selección de figuras de HeroClix.</p>
-        <div class="catalog-grid">
-            <figure class="catalog-item item1">
-                <img src="../assets/marvelLogo.jpg" alt="Marvel Logo">
-                <figcaption>Descubre todas las figuras disponibles de Marvel en nuestro catálogo.</figcaption>
-            </figure>
-            <figure class="catalog-item item2">
-                <img src="../assets/dcLogo.webp" alt="DC Logo">
-                <figcaption>Descubre todas las figuras disponibles de DC en nuestro catálogo.</figcaption>
-            </figure>
-            <figure class="catalog-item item3">
-                <img src="../assets/heroclix-iconix.jpg" alt="HeroClix Iconix">
-                <figcaption>Descubre todas las figuras disponibles de HeroClix Iconix en nuestro catálogo.</figcaption>
-            </figure>
-        </div>
+        <section class="intro">
+            <div class="container">
+                <h1>Fichas disponibles</h1>
+                <p class="mb-0">Explorá las publicaciones y consultá los detalles de cada miniatura.</p>
+            </div>
+        </section>
+        <section class="container py-4 pb-5" aria-labelledby="list-title">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                    <h2 class="h4 fw-bold mb-1" id="list-title">Catálogo</h2>
+                </div>
+            </div>
+            <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-3 g-md-4">
+                <div class="col">
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="../assets/fichas/Bishop-M26-300x300.jpg" alt="Bishop-M26">
+                            <span class="rarity">RARE</span>
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-name">Bishop</h3>
+                            <p class="product-meta mb-0">#014</p>
+                            <p class="price">$ 8.500</p>
+                            <p class="seller mb-2">Vende: ClixKing</p><a class="action" href="#ficha-1"
+                                aria-label="Ver publicación de Bishop">Ver publicación</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="../assets/fichas/Blade-037a-ST-300x300.jpg" alt="Blade-037a-ST">
+                            <span class="rarity">SUPER RARE</span>
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-name">Blade</h3>
+                            <p class="product-meta mb-0">#023</p>
+                            <p class="price">$ 18.500</p>
+                            <p class="seller mb-2">Vende: Multiverse Shop</p><a class="action" href="#ficha-2"
+                                aria-label="Ver publicación de Blade">Ver publicación</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="../assets/fichas/Captain-America-030-xm97-300x300.jpeg"
+                                alt="Captain-America-030-xm97">
+                            <span class="rarity">UNCOMMON</span>
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-name">Capitan America</h3>
+                            <p class="product-meta mb-0">#007</p>
+                            <p class="price">$ 4.900</p>
+                            <p class="seller mb-2">Vende: DiceHero</p><a class="action" href="#ficha-3"
+                                aria-label="Ver publicación de Capitan America">Ver publicación</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="../assets/fichas/Chasm-028-VE-2990-x2-300x300.jpg" alt="Chasm-028-VE">
+                            <span class="rarity">CHASE</span>
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-name">Chasm</h3>
+                            <p class="product-meta mb-0">#055</p>
+                            <p class="price">$ 39.000</p>
+                            <p class="seller mb-2">Vende: ClixKing</p><a class="action" href="#ficha-4"
+                                aria-label="Ver publicación de Chasm">Ver publicación</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="../assets/fichas/Dino-Man-018c-xm97-300x300.jpg" alt="Dino-Man-018c-xm97">
+                            <span class="rarity">RARE</span>
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-name">Dino-Man</h3>
+                            <p class="product-meta mb-0">#018c</p>
+                            <p class="price">$ 10.500</p>
+                            <p class="seller mb-2">Vende: Coleccionista Sur</p><a class="action" href="#ficha-5"
+                                aria-label="Ver publicación de Dino-Man">Ver publicación</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="../assets/fichas/Dormammu-032-ST-300x300.jpg" alt="Dormammu-032-ST">
+                            <span class="rarity">COMMON</span>
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-name">Dormammu</h3>
+                            <p class="product-meta mb-0">#032</p>
+                            <p class="price">$ 3.500</p>
+                            <p class="seller mb-2">Vende: Multiverse Shop</p><a class="action" href="#ficha-6"
+                                aria-label="Ver publicación de Dormammu">Ver publicación</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="../assets/fichas/Jeff-the-Land-Shark-002-1990-x2-300x300.jpg"
+                                alt="Jeff-the-Land-Shark-002">
+                            <span class="rarity">SUPER RARE</span>
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-name">Jeff the Land Shark</h3>
+                            <p class="product-meta mb-0">#032</p>
+                            <p class="price">$ 21.000</p>
+                            <p class="seller mb-2">Vende: DiceHero</p><a class="action" href="#ficha-7"
+                                aria-label="Ver publicación de Jeff the Land Shark">Ver publicación</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="../assets/fichas/Ghost-Rider-038-ST-300x300.jpg" alt="Ghost-Rider-038-ST">
+                            <span class="rarity">CHASE</span>
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-name">Ghost Rider</h3>
+                            <p class="product-meta mb-0">#040</p>
+                            <p class="price">$ 31.000</p>
+                            <p class="seller mb-2">Vende: Coleccionista Sur</p><a class="action" href="#ficha-8"
+                                aria-label="Ver publicación de Ghost Rider">Ver publicación</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="css-modal" id="ficha-1" role="dialog" aria-modal="true" aria-labelledby="titulo-1">
+            <div class="modal-panel">
+                <div class="modal-top">
+                    <h2 class="h5 fw-bold m-0" id="titulo-1">Bishop</h2><a class="close-modal" href="#catalogo"
+                        aria-label="Cerrar detalle">&times;</a>
+                </div>
+                <div class="modal-mid">
+                    <div class="row g-4">
+                        <div class="col-md-5">
+                            <div class="modal-image" aria-label="Imagen ilustrativa">
+                                <img src="../assets/fichas/Bishop-M26-300x300.jpg" alt="Bishop-M26">
+                            </div>
+                            <p class="info-note mt-2 mb-0">Imagen ilustrativa</p>
+                        </div>
+                        <div class="col-md-7"><span class="badge mb-2"
+                                style="background:#62b0ff;color:#091323">Rare</span>
+                            <h3 class="h4 fw-bold">Bishop</h3>
+                            <p class="price fs-3">$ 8.500</p>
+                            <dl class="row detail-lines">
+                                <dt class="col-5">Colección</dt>
+                                <dd class="col-7">MARVEL</dd>
+                                <dt class="col-5">Número</dt>
+                                <dd class="col-7">#014</dd>
+                                <dt class="col-5">Puntos</dt>
+                                <dd class="col-7">75</dd>
+                                <dt class="col-5">Estado</dt>
+                                <dd class="col-7">Excelente</dd>
+                                <dt class="col-5">Vendedor</dt>
+                                <dd class="col-7">ClixKing</dd>
+                                <dt class="col-5">Disponible</dt>
+                                <dd class="col-7 text-success">Sí</dd>
+                            </dl>
+                            <p class="subtle small mb-0">Miniatura en excelente estado, con tarjeta.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-bottom"><button class="not-ready" type="button" disabled>Agregar al carrito
+                        (próximamente)</button></div>
+            </div>
+        </section>
+        <section class="css-modal" id="ficha-2" role="dialog" aria-modal="true" aria-labelledby="titulo-2">
+            <div class="modal-panel">
+                <div class="modal-top">
+                    <h2 class="h5 fw-bold m-0" id="titulo-2">Blade</h2><a class="close-modal" href="#catalogo"
+                        aria-label="Cerrar detalle">&times;</a>
+                </div>
+                <div class="modal-mid">
+                    <div class="row g-4">
+                        <div class="col-md-5">
+                            <div class="modal-image" aria-label="Imagen ilustrativa">
+                                <img src="../assets/fichas/Blade-037a-ST-300x300.jpg" alt="Blade-037a-ST">
+                            </div>
+                            <p class="info-note mt-2 mb-0">Imagen ilustrativa</p>
+                        </div>
+                        <div class="col-md-7">
+                            <span class="badge mb-2" style="background:#bb80ff;color:#091323">Super Rare</span>
+                            <h3 class="h4 fw-bold">Blade</h3>
+                            <p class="price fs-3">$ 18.500</p>
+                            <dl class="row detail-lines">
+                                <dt class="col-5">Colección</dt>
+                                <dd class="col-7">Marvel</dd>
+                                <dt class="col-5">Número</dt>
+                                <dd class="col-7">#023</dd>
+                                <dt class="col-5">Puntos</dt>
+                                <dd class="col-7">100</dd>
+                                <dt class="col-5">Estado</dt>
+                                <dd class="col-7">Nuevo</dd>
+                                <dt class="col-5">Vendedor</dt>
+                                <dd class="col-7">Multiverse Shop</dd>
+                                <dt class="col-5">Disponible</dt>
+                                <dd class="col-7 text-success">Sí</dd>
+                            </dl>
+                            <p class="subtle small mb-0">Miniatura con tarjeta.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-bottom"><button class="not-ready" type="button" disabled>Agregar al carrito
+                        (próximamente)</button></div>
+            </div>
+        </section>
+        <section class="css-modal" id="ficha-3" role="dialog" aria-modal="true" aria-labelledby="titulo-3">
+            <div class="modal-panel">
+                <div class="modal-top">
+                    <h2 class="h5 fw-bold m-0" id="titulo-3">Capitan America</h2><a class="close-modal" href="#catalogo"
+                        aria-label="Cerrar detalle">&times;</a>
+                </div>
+                <div class="modal-mid">
+                    <div class="row g-4">
+                        <div class="col-md-5">
+                            <div class="modal-image" aria-label="Imagen ilustrativa">
+                                <img src="../assets/fichas/Captain-America-030-xm97-300x300.jpeg"
+                                    alt="Captain-America-030-xm97">
+                            </div>
+                            <p class="info-note mt-2 mb-0">Imagen ilustrativa</p>
+                        </div>
+                        <div class="col-md-7"><span class="badge mb-2"
+                                style="background:#4bdb98;color:#091323">Uncommon</span>
+                            <h3 class="h4 fw-bold">Capitan America</h3>
+                            <p class="price fs-3">$ 4.900</p>
+                            <dl class="row detail-lines">
+                                <dt class="col-5">Colección</dt>
+                                <dd class="col-7">MARVEL</dd>
+                                <dt class="col-5">Número</dt>
+                                <dd class="col-7">#007</dd>
+                                <dt class="col-5">Puntos</dt>
+                                <dd class="col-7">50</dd>
+                                <dt class="col-5">Estado</dt>
+                                <dd class="col-7">Excelente</dd>
+                                <dt class="col-5">Vendedor</dt>
+                                <dd class="col-7">DiceHero</dd>
+                                <dt class="col-5">Disponible</dt>
+                                <dd class="col-7 text-success">Sí</dd>
+                            </dl>
+                            <p class="subtle small mb-0">Miniatura con tarjeta.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-bottom"><button class="not-ready" type="button" disabled>Agregar al carrito
+                        (próximamente)</button></div>
+            </div>
+        </section>
+        <section class="css-modal" id="ficha-4" role="dialog" aria-modal="true" aria-labelledby="titulo-4">
+            <div class="modal-panel">
+                <div class="modal-top">
+                    <h2 class="h5 fw-bold m-0" id="titulo-4">Chasm</h2><a class="close-modal" href="#catalogo"
+                        aria-label="Cerrar detalle">&times;</a>
+                </div>
+                <div class="modal-mid">
+                    <div class="row g-4">
+                        <div class="col-md-5">
+                            <div class="modal-image" aria-label="Imagen ilustrativa">
+                                <img src="../assets/fichas/Chasm-028-VE-2990-x2-300x300.jpg" alt="Chasm-028-VE">
+                            </div>
+                            <p class="info-note mt-2 mb-0">Imagen ilustrativa</p>
+                        </div>
+                        <div class="col-md-7"><span class="badge mb-2"
+                                style="background:#fac951;color:#091323">Chase</span>
+                            <h3 class="h4 fw-bold">Chasm</h3>
+                            <p class="price fs-3">$ 39.000</p>
+                            <dl class="row detail-lines">
+                                <dt class="col-5">Colección</dt>
+                                <dd class="col-7">Marvel</dd>
+                                <dt class="col-5">Número</dt>
+                                <dd class="col-7">#055</dd>
+                                <dt class="col-5">Puntos</dt>
+                                <dd class="col-7">150</dd>
+                                <dt class="col-5">Estado</dt>
+                                <dd class="col-7">Usado</dd>
+                                <dt class="col-5">Vendedor</dt>
+                                <dd class="col-7">ClixKing</dd>
+                                <dt class="col-5">Disponible</dt>
+                                <dd class="col-7 text-success">Sí</dd>
+                            </dl>
+                            <p class="subtle small mb-0">Pieza usada, con leves señales de manipulación.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-bottom"><button class="not-ready" type="button" disabled>Agregar al carrito
+                        (próximamente)</button></div>
+            </div>
+        </section>
+        <section class="css-modal" id="ficha-5" role="dialog" aria-modal="true" aria-labelledby="titulo-5">
+            <div class="modal-panel">
+                <div class="modal-top">
+                    <h2 class="h5 fw-bold m-0" id="titulo-5">Dino-Man</h2><a class="close-modal" href="#catalogo"
+                        aria-label="Cerrar detalle">&times;</a>
+                </div>
+                <div class="modal-mid">
+                    <div class="row g-4">
+                        <div class="col-md-5">
+                            <div class="modal-image" aria-label="Imagen ilustrativa">
+                                <img src="../assets/fichas/Dino-Man-018c-xm97-300x300.jpg" alt="Dino-Man-018c-xm97">
+                            </div>
+                            <p class="info-note mt-2 mb-0">Imagen ilustrativa</p>
+                        </div>
+                        <div class="col-md-7"><span class="badge mb-2"
+                                style="background:#62b0ff;color:#091323">Rare</span>
+                            <h3 class="h4 fw-bold">Dino-Man</h3>
+                            <p class="price fs-3">$ 10.500</p>
+                            <dl class="row detail-lines">
+                                <dt class="col-5">Colección</dt>
+                                <dd class="col-7">Marvel</dd>
+                                <dt class="col-5">Número</dt>
+                                <dd class="col-7">#018</dd>
+                                <dt class="col-5">Puntos</dt>
+                                <dd class="col-7">80</dd>
+                                <dt class="col-5">Estado</dt>
+                                <dd class="col-7">Excelente</dd>
+                                <dt class="col-5">Vendedor</dt>
+                                <dd class="col-7">Coleccionista Sur</dd>
+                                <dt class="col-5">Disponible</dt>
+                                <dd class="col-7 text-success">Sí</dd>
+                            </dl>
+                            <p class="subtle small mb-0">Figura con tarjeta.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-bottom"><button class="not-ready" type="button" disabled>Agregar al carrito
+                        (próximamente)</button></div>
+            </div>
+        </section>
+        <section class="css-modal" id="ficha-6" role="dialog" aria-modal="true" aria-labelledby="titulo-6">
+            <div class="modal-panel">
+                <div class="modal-top">
+                    <h2 class="h5 fw-bold m-0" id="titulo-6">Dormammu</h2><a class="close-modal" href="#catalogo"
+                        aria-label="Cerrar detalle">&times;</a>
+                </div>
+                <div class="modal-mid">
+                    <div class="row g-4">
+                        <div class="col-md-5">
+                            <div class="modal-image" aria-label="Imagen ilustrativa">
+                                <img src="../assets/fichas/Dormammu-032-ST-300x300.jpg" alt="Dormammu-032-ST">
+                            </div>
+                            <p class="info-note mt-2 mb-0">Imagen ilustrativa</p>
+                        </div>
+                        <div class="col-md-7"><span class="badge mb-2"
+                                style="background:#9aabc3;color:#091323">Common</span>
+                            <h3 class="h4 fw-bold">Dormammu</h3>
+                            <p class="price fs-3">$ 3.500</p>
+                            <dl class="row detail-lines">
+                                <dt class="col-5">Colección</dt>
+                                <dd class="col-7">MARVEL</dd>
+                                <dt class="col-5">Número</dt>
+                                <dd class="col-7">#032</dd>
+                                <dt class="col-5">Puntos</dt>
+                                <dd class="col-7">60</dd>
+                                <dt class="col-5">Estado</dt>
+                                <dd class="col-7">Usado</dd>
+                                <dt class="col-5">Vendedor</dt>
+                                <dd class="col-7">Multiverse Shop</dd>
+                                <dt class="col-5">Disponible</dt>
+                                <dd class="col-7 text-success">Sí</dd>
+                            </dl>
+                            <p class="subtle small mb-0">Ficha sin tarjeta.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-bottom"><button class="not-ready" type="button" disabled>Agregar al carrito
+                        (próximamente)</button></div>
+            </div>
+        </section>
+        <section class="css-modal" id="ficha-7" role="dialog" aria-modal="true" aria-labelledby="titulo-7">
+            <div class="modal-panel">
+                <div class="modal-top">
+                    <h2 class="h5 fw-bold m-0" id="titulo-7">Jeff the Land Shark</h2><a class="close-modal"
+                        href="#catalogo" aria-label="Cerrar detalle">&times;</a>
+                </div>
+                <div class="modal-mid">
+                    <div class="row g-4">
+                        <div class="col-md-5">
+                            <div class="modal-image" aria-label="Imagen ilustrativa">
+                                <img src="../assets/fichas/Jeff-the-Land-Shark-002-1990-x2-300x300.jpg"
+                                    alt="Jeff-the-Land-Shark-002">
+                            </div>
+                            <p class="info-note mt-2 mb-0">Imagen ilustrativa</p>
+                        </div>
+                        <div class="col-md-7"><span class="badge mb-2" style="background:#bb80ff;color:#091323">Super
+                                Rare</span>
+                            <h3 class="h4 fw-bold">Jeff the Land Shark</h3>
+                            <p class="price fs-3">$ 21.000</p>
+                            <dl class="row detail-lines">
+                                <dt class="col-5">Colección</dt>
+                                <dd class="col-7">Marvel</dd>
+                                <dt class="col-5">Número</dt>
+                                <dd class="col-7">#032</dd>
+                                <dt class="col-5">Puntos</dt>
+                                <dd class="col-7">90</dd>
+                                <dt class="col-5">Estado</dt>
+                                <dd class="col-7">Excelente</dd>
+                                <dt class="col-5">Vendedor</dt>
+                                <dd class="col-7">DiceHero</dd>
+                                <dt class="col-5">Disponible</dt>
+                                <dd class="col-7 text-success">Sí</dd>
+                            </dl>
+                            <p class="subtle small mb-0">Miniatura con tarjeta.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-bottom"><button class="not-ready" type="button" disabled>Agregar al carrito
+                        (próximamente)</button></div>
+            </div>
+        </section>
+        <section class="css-modal" id="ficha-8" role="dialog" aria-modal="true" aria-labelledby="titulo-8">
+            <div class="modal-panel">
+                <div class="modal-top">
+                    <h2 class="h5 fw-bold m-0" id="titulo-8">Ghost Rider</h2><a class="close-modal" href="#catalogo"
+                        aria-label="Cerrar detalle">&times;</a>
+                </div>
+                <div class="modal-mid">
+                    <div class="row g-4">
+                        <div class="col-md-5">
+                            <div class="modal-image" aria-label="Imagen ilustrativa">
+                                <img src="../assets/fichas/Ghost-Rider-038-ST-300x300.jpg" alt="Ghost-Rider-038-ST">
+                            </div>
+                            <p class="info-note mt-2 mb-0">Imagen ilustrativa</p>
+                        </div>
+                        <div class="col-md-7"><span class="badge mb-2"
+                                style="background:#fac951;color:#091323">Chase</span>
+                            <h3 class="h4 fw-bold">Ghost Rider</h3>
+                            <p class="price fs-3">$ 31.000</p>
+                            <dl class="row detail-lines">
+                                <dt class="col-5">Colección</dt>
+                                <dd class="col-7">MARVEL</dd>
+                                <dt class="col-5">Número</dt>
+                                <dd class="col-7">#040</dd>
+                                <dt class="col-5">Puntos</dt>
+                                <dd class="col-7">125</dd>
+                                <dt class="col-5">Estado</dt>
+                                <dd class="col-7">Nuevo</dd>
+                                <dt class="col-5">Vendedor</dt>
+                                <dd class="col-7">Coleccionista Sur</dd>
+                                <dt class="col-5">Disponible</dt>
+                                <dd class="col-7 text-success">Sí</dd>
+                            </dl>
+                            <p class="subtle small mb-0">Miniatura con tarjeta.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-bottom"><button class="not-ready" type="button" disabled>Agregar al carrito
+                        (próximamente)</button></div>
+            </div>
+        </section>
     </main>
     <footer class="footer">
         <section class="footer-content">
