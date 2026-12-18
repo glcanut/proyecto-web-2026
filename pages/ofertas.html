@@ -46,12 +46,352 @@
         </nav>
     </header>
     <main>
-        <figure>
-            <img src="../assets/wizkids-logo.png" alt="Ofertas Especiales">
-            <figcaption>Descubre nuestras ofertas exclusivas y ahorra en tus productos favoritos.</figcaption>
-        </figure>
-        <h1>Ofertas Especiales</h1>
-        <p>Descubre nuestras ofertas exclusivas y ahorra en tus productos favoritos.</p>
+        <section class="hero">
+            <div class="container">
+                <p class="eyebrow mb-2">Oportunidades para coleccionistas</p>
+                <h1>Ofertas que <span>valen la pena.</span></h1>
+                <p class="fs-6 mt-3 mb-4 col-lg-7">Encontrá fichas HeroClix con precios rebajados, antes de que
+                    otro coleccionista se las lleve.</p>
+            </div>
+        </section>
+        <div class="container py-4 py-md-5">
+            <section class="feature mb-5" aria-labelledby="featureTitle">
+                <div class="row align-items-center gy-2">
+                    <div class="col-md-7">
+                        <p class="feature-mark mb-2">★ Oferta destacada</p>
+                        <h2 id="featureTitle">Un Chase para tu colección</h2>
+                        <p class="muted">Thanos · Marvel</p>
+                        <div class="d-flex gap-3 align-items-center flex-wrap mb-3"><span
+                                class="text-decoration-line-through muted">$ 48.000</span><strong
+                                class="fs-2 text-warning">$ 39.000</strong><span
+                                class="badge text-bg-danger">-19%</span></div><a href="#oferta-4"
+                            class="feature-cta">Ver oferta destacada →</a>
+                    </div>
+                    <div class="col-md-5 ofertaDestacada">
+                        <img src="../assets/thanos.jpg" alt="Thanos" class="feature-img">
+                    </div>
+                </div>
+            </section>
+            <section class="promo-section" aria-labelledby="promoTitle">
+                <div class="promo-heading-row mb-3">
+                    <div>
+                        <p class="eyebrow mb-1">Descubrí promociones</p>
+                    </div>
+                </div>
+                <div id="promoPanoramico" class="carousel slide promo-carousel" data-bs-interval="false">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#promoPanoramico" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Ir al banner 1"></button>
+                        <button type="button" data-bs-target="#promoPanoramico" data-bs-slide-to="1" class=""
+                            aria-label="Ir al banner 2"></button>
+                        <button type="button" data-bs-target="#promoPanoramico" data-bs-slide-to="2" class=""
+                            aria-label="Ir al banner 0"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active"><a class="promo-banner" href="#ofertas"
+                                style="--promo:#712f48" aria-label="Explorar ofertas de Marvel">
+                                <img src="../assets/HC-DnD-Series-One-Booster-Brick-Available-Now.avif"
+                                    alt="HC-DnD-Series-One-Booster-Brick">
+                            </a></div>
+                        <div class="carousel-item "><a class="promo-banner" href="#ofertas" style="--promo:#174b7d"
+                                aria-label="Explorar ofertas de DC Comics">
+                                <img src="../assets/Trigon-and-Raven-Web-Page-Header.jpg" alt="Trigon-and-Raven">
+                            </a></div>
+                        <div class="carousel-item "><a class="promo-banner" href="#ofertas" style="--promo:#644977"
+                                aria-label="Explorar ofertas de Super Rare">
+                                <img src="../assets/DCHeroClix-BatcaveVol1.jpg" alt="Batcave">
+                            </a></div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#promoPanoramico"
+                        data-bs-slide="prev" aria-label="Banner anterior">
+                        <span class="carousel-control-prev-icon" aria-hidden="true">
+                        </span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#promoPanoramico"
+                        data-bs-slide="next" aria-label="Banner siguiente">
+                        <span class="carousel-control-next-icon" aria-hidden="true">
+                        </span>
+                    </button>
+                </div>
+            </section>
+            <section id="ofertas" aria-labelledby="offersTitle">
+                <div class="d-flex flex-wrap gap-2 justify-content-between align-items-end mb-4">
+                    <div>
+                        <p class="eyebrow mb-1">Precios especiales</p>
+                        <h2 id="offersTitle" class="heading h3 mb-0">Todas las ofertas</h2>
+                    </div><span class="muted small">6 publicaciones de ejemplo</span>
+                </div>
+                <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-3 g-md-4">
+                    <div class="col">
+                        <article class="deal">
+                            <div class="photo">
+                                <img src="../assets/batman.webp" alt="Batman" class="oferta-img">
+                                <span class="discount">-26%</span>
+                                <span class="ofertaRarity">RARE</span>
+                            </div>
+                            <div class="deal-body">
+                                <h3>Batman</h3>
+                                <p class="deal-meta m-0">DC · #014<br>Excelente</p><span class="old">$
+                                    11.500</span><span class="new">$ 8.500</span><span class="save">Ahorrás $
+                                    3.000</span>
+                                <div class="seller mt-3">Vende: ClixKing</div><a class="deal-btn" href="#oferta-1">Ver
+                                    oferta</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="deal">
+                            <div class="photo">
+                                <img src="../assets/spider-man.jpg" alt="Spider-Man" class="oferta-img">
+                                <span class="discount">-23%</span>
+                                <span class="ofertaRarity">SUPER RARE</span>
+                            </div>
+                            <div class="deal-body">
+                                <h3>Spider-Man</h3>
+                                <p class="deal-meta m-0">Marvel · #023<br>Nuevo</p><span class="old">$
+                                    24.000</span><span class="new">$ 18.500</span><span class="save">Ahorrás $
+                                    5.500</span>
+                                <div class="seller mt-3">Vende: Multiverse Shop</div><a class="deal-btn"
+                                    href="#oferta-2">Ver oferta</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="deal">
+                            <div class="photo">
+                                <img src="../assets/flash.jpg" alt="Flash" class="oferta-img">
+                                <span class="discount">-30%</span>
+                                <span class="ofertaRarity">UNCOMMON</span>
+                            </div>
+                            <div class="deal-body">
+                                <h3>Flash</h3>
+                                <p class="deal-meta m-0">DC · #007<br>Excelente</p><span class="old">$ 7.000</span><span
+                                    class="new">$ 4.900</span><span class="save">Ahorrás $ 2.100</span>
+                                <div class="seller mt-3">Vende: DiceHero</div><a class="deal-btn" href="#oferta-3">Ver
+                                    oferta</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="deal">
+                            <div class="photo">
+                                <img src="../assets/thanos.jpg" alt="Thanos" class="oferta-img">
+                                <span class="discount">-19%</span>
+                                <span class="ofertaRarity">CHASE</span>
+                            </div>
+                            <div class="deal-body">
+                                <h3>Thanos</h3>
+                                <p class="deal-meta m-0">Marvel · #055<br>Usado</p><span class="old">$
+                                    48.000</span><span class="new">$ 39.000</span><span class="save">Ahorrás $
+                                    9.000</span>
+                                <div class="seller mt-3">Vende: ClixKing</div><a class="deal-btn" href="#oferta-4">Ver
+                                    oferta</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="deal">
+                            <div class="photo">
+                                <img src="../assets/07_IronMan.jpg" alt="Iron Man" class="oferta-img">
+                                <span class="discount">-25%</span>
+                                <span class="ofertaRarity">RARE</span>
+                            </div>
+                            <div class="deal-body">
+                                <h3>Iron Man</h3>
+                                <p class="deal-meta m-0">Marvel · #018<br>Excelente</p><span class="old">$
+                                    14.000</span><span class="new">$ 10.500</span><span class="save">Ahorrás $
+                                    3.500</span>
+                                <div class="seller mt-3">Vende: Coleccionista Sur</div><a class="deal-btn"
+                                    href="#oferta-5">Ver oferta</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="deal">
+                            <div class="photo">
+                                <img src="../assets/Wonder-Woman-061.jpg" alt="Wonder Woman" class="oferta-img">
+                                <span class="discount">-22%</span>
+                                <span class="ofertaRarity">CHASE</span>
+                            </div>
+                            <div class="deal-body">
+                                <h3>Wonder Woman</h3>
+                                <p class="deal-meta m-0">DC · #040<br>Nuevo</p><span class="old">$ 40.000</span><span
+                                    class="new">$ 31.000</span><span class="save">Ahorrás $ 9.000</span>
+                                <div class="seller mt-3">Vende: Coleccionista Sur</div><a class="deal-btn"
+                                    href="#oferta-6">Ver oferta</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <section id="oferta-1" class="offer-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle1">
+        <div class="modal-box">
+            <div class="modal-head">
+                <h2 class="h5 fw-bold m-0" id="modalTitle1">Batman en oferta</h2><a href="#ofertas" class="modal-close"
+                    aria-label="Cerrar detalle">&times;</a>
+            </div>
+            <div class="modal-content-inner">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-5">
+                        <div class="modal-figure" aria-label="Imagen ilustrativa">
+                            <img src="../assets/batman.webp" alt="Batman" class="oferta-img">
+                        </div>
+                    </div>
+                    <div class="col-md-7"><span class="badge text-bg-danger mb-2">-26% OFF</span>
+                        <h3 class="h4 fw-bold">Batman</h3>
+                        <p class="m-0 muted text-decoration-line-through">$ 11.500</p>
+                        <p class="fs-2 fw-bold text-warning">$ 8.500</p>
+                        <p><span class="detail-label">Colección:</span> DC · #014<br><span
+                                class="detail-label">Rareza:</span> Rare<br><span class="detail-label">Estado:</span>
+                            Excelente<br><span class="detail-label">Vendedor:</span> ClixKing</p>
+                        <p class="info">Oferta ilustrativa. El carrito se integrará en otra etapa.</p><button
+                            type="button" class="no-action" disabled>Agregar al carrito (próximamente)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="oferta-2" class="offer-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle2">
+        <div class="modal-box">
+            <div class="modal-head">
+                <h2 class="h5 fw-bold m-0" id="modalTitle2">Spider-Man en oferta</h2><a href="#ofertas"
+                    class="modal-close" aria-label="Cerrar detalle">&times;</a>
+            </div>
+            <div class="modal-content-inner">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-5">
+                        <div class="modal-figure" aria-label="Imagen ilustrativa">
+                            <img src="../assets/spider-man.jpg" alt="Spider-Man" class="oferta-img">
+                        </div>
+                        <p class="info mt-2 mb-0">Imagen ilustrativa</p>
+                    </div>
+                    <div class="col-md-7"><span class="badge text-bg-danger mb-2">-23% OFF</span>
+                        <h3 class="h4 fw-bold">Spider-Man</h3>
+                        <p class="m-0 muted text-decoration-line-through">$ 24.000</p>
+                        <p class="fs-2 fw-bold text-warning">$ 18.500</p>
+                        <p><span class="detail-label">Colección:</span> Marvel · #023<br><span
+                                class="detail-label">Rareza:</span> Super Rare<br><span
+                                class="detail-label">Estado:</span> Nuevo<br><span class="detail-label">Vendedor:</span>
+                            Multiverse Shop</p>
+                        <p class="info">Oferta ilustrativa. El carrito se integrará en otra etapa.</p><button
+                            type="button" class="no-action" disabled>Agregar al carrito (próximamente)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="oferta-3" class="offer-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle3">
+        <div class="modal-box">
+            <div class="modal-head">
+                <h2 class="h5 fw-bold m-0" id="modalTitle3">Flash en oferta</h2><a href="#ofertas" class="modal-close"
+                    aria-label="Cerrar detalle">&times;</a>
+            </div>
+            <div class="modal-content-inner">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-5">
+                        <div class="modal-figure" aria-label="Imagen ilustrativa">
+                            <img src="../assets/flash.jpg" alt="Flash" class="oferta-img">
+                        </div>
+                    </div>
+                    <div class="col-md-7"><span class="badge text-bg-danger mb-2">-30% OFF</span>
+                        <h3 class="h4 fw-bold">Flash</h3>
+                        <p class="m-0 muted text-decoration-line-through">$ 7.000</p>
+                        <p class="fs-2 fw-bold text-warning">$ 4.900</p>
+                        <p><span class="detail-label">Colección:</span> DC · #007<br><span
+                                class="detail-label">Rareza:</span> Uncommon<br><span
+                                class="detail-label">Estado:</span> Excelente<br><span
+                                class="detail-label">Vendedor:</span> DiceHero</p>
+                        <p class="info">Oferta ilustrativa. El carrito se integrará en otra etapa.</p><button
+                            type="button" class="no-action" disabled>Agregar al carrito (próximamente)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="oferta-4" class="offer-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle4">
+        <div class="modal-box">
+            <div class="modal-head">
+                <h2 class="h5 fw-bold m-0" id="modalTitle4">Thanos en oferta</h2><a href="#ofertas" class="modal-close"
+                    aria-label="Cerrar detalle">&times;</a>
+            </div>
+            <div class="modal-content-inner">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-5">
+                        <div class="modal-figure" style="--tint:#715581" aria-label="Imagen ilustrativa">
+                            <img src="../assets/thanos.jpg" alt="Thanos" class="oferta-img">
+                        </div>
+                    </div>
+                    <div class="col-md-7"><span class="badge text-bg-danger mb-2">-19% OFF</span>
+                        <h3 class="h4 fw-bold">Thanos</h3>
+                        <p class="m-0 muted text-decoration-line-through">$ 48.000</p>
+                        <p class="fs-2 fw-bold text-warning">$ 39.000</p>
+                        <p><span class="detail-label">Colección:</span> Marvel · #055<br><span
+                                class="detail-label">Rareza:</span> Chase<br><span class="detail-label">Estado:</span>
+                            Usado<br><span class="detail-label">Vendedor:</span> ClixKing</p>
+                        <p class="info">Oferta ilustrativa. El carrito se integrará en otra etapa.</p><button
+                            type="button" class="no-action" disabled>Agregar al carrito (próximamente)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="oferta-5" class="offer-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle5">
+        <div class="modal-box">
+            <div class="modal-head">
+                <h2 class="h5 fw-bold m-0" id="modalTitle5">Iron Man en oferta</h2><a href="#ofertas"
+                    class="modal-close" aria-label="Cerrar detalle">&times;</a>
+            </div>
+            <div class="modal-content-inner">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-5">
+                        <div class="modal-figure" style="--tint:#915536" aria-label="Imagen ilustrativa">
+                            <img src="../assets/07_IronMan.jpg" alt="Iron Man" class="oferta-img">
+                        </div>
+                    </div>
+                    <div class="col-md-7"><span class="badge text-bg-danger mb-2">-25% OFF</span>
+                        <h3 class="h4 fw-bold">Iron Man</h3>
+                        <p class="m-0 muted text-decoration-line-through">$ 14.000</p>
+                        <p class="fs-2 fw-bold text-warning">$ 10.500</p>
+                        <p><span class="detail-label">Colección:</span> Marvel · #018<br><span
+                                class="detail-label">Rareza:</span> Rare<br><span class="detail-label">Estado:</span>
+                            Excelente<br><span class="detail-label">Vendedor:</span> Coleccionista Sur</p>
+                        <p class="info">Oferta ilustrativa. El carrito se integrará en otra etapa.</p><button
+                            type="button" class="no-action" disabled>Agregar al carrito (próximamente)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="oferta-6" class="offer-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle6">
+        <div class="modal-box">
+            <div class="modal-head">
+                <h2 class="h5 fw-bold m-0" id="modalTitle6">Wonder Woman en oferta</h2><a href="#ofertas"
+                    class="modal-close" aria-label="Cerrar detalle">&times;</a>
+            </div>
+            <div class="modal-content-inner">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-5">
+                        <div class="modal-figure" style="--tint:#80552d" aria-label="Imagen ilustrativa">
+                            <img src="../assets/Wonder-Woman-061.jpg" alt="Wonder Woman" class="oferta-img">
+                        </div>
+                        <p class="info mt-2 mb-0">Imagen ilustrativa</p>
+                    </div>
+                    <div class="col-md-7"><span class="badge text-bg-danger mb-2">-22% OFF</span>
+                        <h3 class="h4 fw-bold">Wonder Woman</h3>
+                        <p class="m-0 muted text-decoration-line-through">$ 40.000</p>
+                        <p class="fs-2 fw-bold text-warning">$ 31.000</p>
+                        <p><span class="detail-label">Colección:</span> DC · #040<br><span
+                                class="detail-label">Rareza:</span> Chase<br><span class="detail-label">Estado:</span>
+                            Nuevo<br><span class="detail-label">Vendedor:</span> Coleccionista Sur</p>
+                        <p class="info">Oferta ilustrativa. El carrito se integrará en otra etapa.</p><button
+                            type="button" class="no-action" disabled>Agregar al carrito (próximamente)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
     </main>
     <footer class="footer">
         <section class="footer-content">
